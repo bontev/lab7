@@ -1,0 +1,319 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2a37;
+  background: #ffffff;
+  line-height: 1.5;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.header {
+  background: #ffffff;
+  border-bottom: 2px solid #f0d3dc;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6b4a9e;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo i {
+  font-size: 26px;
+}
+
+.phone {
+  padding: 10px 18px;
+  background: #f8d7df;
+  border: 1px solid #e7b9c7;
+  border-radius: 6px;
+  color: #1f2a37;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.phone i {
+  margin-right: 6px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cart {
+  padding: 10px 14px;
+  border: 1px solid #6b4a9e;
+  border-radius: 6px;
+  color: #6b4a9e;
+  font-weight: bold;
+}
+
+.cart i {
+  margin-right: 6px;
+}
+
+.nav {
+  background: #f8d7df;
+  border-bottom: 1px solid #e7b9c7;
+}
+
+.nav .wrap {
+  display: flex;
+  gap: 25px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.nav a {
+  color: #1f2a37;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 25px;
+  padding-top: 25px;
+  padding-bottom: 30px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.lead {
+  margin: 0 0 20px;
+  color: #4b5563;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d8dde3;
+  border-radius: 8px;
+}
+
+.card-img {
+  height: 180px;
+  background: #eef6fc;
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+}
+
+.card-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.card-body p {
+  margin: 0 0 12px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.price {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.buy {
+  width: 100%;
+  padding: 9px;
+  background: #ffffff;
+  border: 1px solid #6b4a9e;
+  border-radius: 6px;
+  color: #6b4a9e;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.promo {
+  padding: 15px;
+  background: #f8d7df;
+  border: 1px solid #e7b9c7;
+  border-radius: 8px;
+}
+
+.promo h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.promo p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.search {
+  margin-top: auto;
+}
+
+.search label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.search input {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #b9c2cc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.empty {
+  display: none;
+  margin: 15px 0 0;
+  color: #b02a4a;
+  font-weight: bold;
+}
+
+.delivery {
+  padding: 25px 0;
+  background: #eef6fc;
+  border-top: 1px solid #cfe6f5;
+}
+
+.delivery h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.delivery p {
+  max-width: 800px;
+  margin: 0;
+}
+
+.footer {
+  padding: 20px 0;
+  background: #cfe6f5;
+  border-top: 1px solid #b7d7ec;
+  font-size: 14px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer a {
+  color: #1f2a37;
+  text-decoration: none;
+}
+
+.footer i {
+  margin-left: 8px;
+  color: #6b4a9e;
+  font-size: 20px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar .promo,
+  .sidebar .search {
+    flex: 1 1 240px;
+  }
+
+  .sidebar .search {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav .wrap {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .sidebar {
+    flex-direction: column;
+  }
+
+  .sidebar .promo,
+  .sidebar .search {
+    flex: 0 0 auto;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+}

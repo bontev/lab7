@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>РучкаМаркет — шариковые ручки с доставкой</title>
+  <meta name="description" content="Купить шариковые ручки в Минске: классические, гелевые и подарочные наборы. Низкие цены, доставка по Беларуси, ручки с логотипом на заказ.">
+  <meta name="keywords" content="купить шариковую ручку, шариковые ручки, гелевые ручки, набор ручек, ручка с логотипом, канцелярия, ручки оптом, письменные принадлежности">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NCA2NCc+PHJlY3Qgd2lkdGg9JzY0JyBoZWlnaHQ9JzY0JyByeD0nMTInIGZpbGw9JyM2YjRhOWUnLz48cGF0aCBkPSdNMjIgNDIgTDQwIDI0IEw0OCAzMiBMMzAgNTAgWicgZmlsbD0nd2hpdGUnLz48cGF0aCBkPSdNNDAgMjQgTDQ2IDE4IEw1NCAyNiBMNDggMzIgWicgZmlsbD0nI2Y4ZDdkZicvPjwvc3ZnPg==">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#">
+        <i class="fa-solid fa-pen-nib"></i>
+        РучкаМаркет
+      </a>
+      <div class="header-right">
+        <a class="phone" href="tel:+375291234567">
+          <i class="fa-solid fa-phone"></i>
+          +375 (29) 123-45-67
+        </a>
+        <span class="cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cart-count">0</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a href="#catalog">Каталог</a>
+      <a href="#delivery">Доставка и оплата</a>
+    </div>
+  </nav>
+
+  <main class="wrap layout">
+
+    <section class="products" id="catalog">
+      <h1>Шариковые ручки для учёбы, офиса и подарков</h1>
+      <p class="lead">
+        В «РучкаМаркет» можно купить шариковые ручки на каждый день и целыми наборами.
+        Все товары есть в наличии, а заказы по Минску привозим за один-два дня.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-img">
+            <img src="images/pen-1.jpg" alt="Золотистая шариковая ручка «Студент»" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h2>Ручка классическая «Студент»</h2>
+            <p>Классическая шариковая ручка с колпачком. Мягкое письмо и прочный металлический корпус.</p>
+            <span class="price">12,50 BYN</span>
+            <button class="buy" type="button">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/pen-2.jpg" alt="Гелевые ручки «Офис»" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h2>Ручка гелевая «Офис»</h2>
+            <p>Тонкий стержень 0,5 мм. Подходит для документов, конспектов и подписей.</p>
+            <span class="price">15,90 BYN</span>
+            <button class="buy" type="button">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/pen-3.jpg" alt="Набор разноцветных шариковых ручек" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h2>Набор ручек «Цветной»</h2>
+            <p>Шесть шариковых ручек разных цветов. Удобно для школы и офиса.</p>
+            <span class="price">24,00 BYN</span>
+            <button class="buy" type="button">В корзину</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="images/pen-4.jpg" alt="Деревянная ручка с гравировкой" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h2>Ручка с гравировкой на заказ</h2>
+            <p>Деревянная ручка с гравировкой логотипа вашей компании. Минимальный заказ — 50 штук.</p>
+            <span class="price">от 5,00 BYN</span>
+            <button class="buy" type="button">В корзину</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="empty">Ничего не найдено</p>
+    </section>
+
+    <aside class="sidebar">
+      <div class="promo">
+        <h2>Скидка 20%</h2>
+        <p>На набор ручек «Цветной» при заказе до конца месяца.</p>
+      </div>
+
+      <div class="promo">
+        <h2>Доставка от 50 BYN</h2>
+        <p>Бесплатно по Минску при заказе от 50 рублей.</p>
+      </div>
+
+      <div class="search">
+        <label for="search">Поиск по каталогу</label>
+        <input type="text" id="search" placeholder="Например, гелевая">
+      </div>
+    </aside>
+
+  </main>
+
+  <section class="delivery" id="delivery">
+    <div class="wrap">
+      <h2>Доставка и оплата</h2>
+      <p>
+        Доставляем заказы по Минску курьером в течение 1–2 дней, по Беларуси — почтой за 2–4 дня.
+        Оплатить заказ можно наличными при получении, картой или переводом.
+        Самовывоз работает со склада на ул. Платонова, 39.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>РучкаМаркет</strong><br>
+        г. Минск, ул. Платонова, 39<br>
+        <a href="tel:+375291234567">+375 (29) 123-45-67</a>
+      </div>
+      <div>
+        <a href="mailto:info@ruchkamarket.by">info@ruchkamarket.by</a><br>
+        © <span id="year">2026</span> РучкаМаркет
+      </div>
+      <div>
+        Принимаем к оплате:
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
